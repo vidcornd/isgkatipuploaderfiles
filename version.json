@@ -108,6 +108,12 @@
       "url": "https://github.com/vidcornd/isgkatipuploaderfiles/releases/download/1.1.7/VidcoISG_Setup.exe",
       "releaseDate": "2026-11-23",
       "changelog": "[DÜZELTME] İSG sözleşmeleri yüklenirken TC numarası yıldızlı görünen personel artık bulunuyor; eşleştirme ad soyad ve TC'nin görünen haneleriyle yapılıyor. \n[İYİLEŞTİRME] Tarayıcı açılamadığında veya yanıt vermediğinde uygulama beklemeden Microsoft Edge ile devam ediyor. \n[İYİLEŞTİRME] Tarayıcı hatalarında daha sade mesajlar gösteriliyor; antivirüs programı tarayıcıyı engelliyorsa kullanıcı adıyla bilgilendiriliyor."
+    },
+    {
+      "version": "1.1.8",
+      "url": "https://github.com/vidcornd/isgkatipuploaderfiles/releases/download/1.1.8/VidcoISG_Setup.exe",
+      "releaseDate": "2026-12-03",
+      "changelog": "[YENİ] (Beta) İSG-Katip'te iptal edilen veya sonlandırılan sözleşmeler, e-Devlet ile giriş yapıldığında sistemde otomatik olarak güncelleniyor; sonlandırma nedeni, sonlandıran kişi ve tarih bilgileri de yazılıyor. \n[YENİ] (Beta) Bu özellik test şifresiyle açılıyor; kullanmak isterseniz Destek üzerinden bizimle iletişime geçebilirsiniz. \n[İYİLEŞTİRME] e-Devlet'ten sözleşmeler çekildikten sonra yükleme kendiliğinden başlıyor; ayrıca 'Başlat' butonuna basmak gerekmiyor."
     }
   ]
 }
