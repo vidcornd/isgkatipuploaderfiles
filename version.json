@@ -120,6 +120,12 @@
       "url": "https://github.com/vidcornd/isgkatipuploaderfiles/releases/download/1.1.9/VidcoISG_Setup.exe",
       "releaseDate": "2026-12-04",
       "changelog": "[YENİ] (Beta) İSG-Katip'te iptal edilen veya sonlandırılan sözleşmeler, e-Devlet ile giriş yapıldığında tespit edilip size listeleniyor; yalnızca onayladığınız sözleşmeler sistemde güncelleniyor. \n[YENİ] (Beta) Onay ekranında sözleşmelerin sistemdeki ve İSG-Katip'teki statü ve onay durumları, sonlandırma nedeni, sonlandıran kişi ve tarih bilgileri gösteriliyor. \n[YENİ] (Beta) Bu özellik test şifresiyle açılıyor; kullanmak isterseniz Destek üzerinden bizimle iletişime geçebilirsiniz. \n[İYİLEŞTİRME] e-Devlet'ten sözleşmeler çekildikten sonra yükleme kendiliğinden başlıyor; ayrıca 'Başlat' butonuna basmak gerekmiyor."
+    },
+    {
+      "version": "1.2.0",
+      "url": "https://github.com/vidcornd/isgkatipuploaderfiles/releases/download/1.2.0/VidcoISG_Setup.exe",
+      "releaseDate": "2026-12-08",
+      "changelog": "[YENİ] İSG-Katip'te iptal edilen veya sonlandırılan sözleşmelerin sistemde güncellenmesi beta sürecini tamamladı ve artık tüm kullanıcılara açık. Test şifresi sorulmaz. \n[YENİ] e-Devlet ile giriş yapıldığında, sistemde aktif görünüp İSG-Katip'te iptal edilmiş veya sonlandırılmış sözleşmeler onay beklenmeden otomatik olarak güncelleniyor; statü, onay durumu, sonlandırma nedeni, sonlandıran kişi ve tarih bilgileri yazılıyor. Hiçbir kayıt silinmez. \n[İYİLEŞTİRME] e-Devlet butonuna basıldığında artık soru sorulmadan doğrudan giriş ekranı açılıyor. \n[BİLGİ] Güncellenen sözleşmeler işlem sonunda gösterilir ve log klasöründeki 'iptal_edilen_sozlesmeler.txt' dosyasına yazılır."
     }
   ]
 }
