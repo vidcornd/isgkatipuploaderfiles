@@ -126,6 +126,12 @@
       "url": "https://github.com/vidcornd/isgkatipuploaderfiles/releases/download/1.2.0/VidcoISG_Setup.exe",
       "releaseDate": "2026-12-08",
       "changelog": "[YENİ] İSG-Katip'te iptal edilen veya sonlandırılan sözleşmelerin sistemde güncellenmesi beta sürecini tamamladı ve artık tüm kullanıcılara açık. Test şifresi sorulmaz. \n[YENİ] e-Devlet ile giriş yapıldığında, sistemde aktif görünüp İSG-Katip'te iptal edilmiş veya sonlandırılmış sözleşmeler onay beklenmeden otomatik olarak güncelleniyor; statü, onay durumu, sonlandırma nedeni, sonlandıran kişi ve tarih bilgileri yazılıyor. Hiçbir kayıt silinmez. \n[İYİLEŞTİRME] e-Devlet butonuna basıldığında artık soru sorulmadan doğrudan giriş ekranı açılıyor. \n[BİLGİ] Güncellenen sözleşmeler işlem sonunda gösterilir ve log klasöründeki 'iptal_edilen_sozlesmeler.txt' dosyasına yazılır."
+    },
+    {
+      "version": "1.2.1",
+      "url": "https://github.com/vidcornd/isgkatipuploaderfiles/releases/download/1.2.1/VidcoISG_Setup.exe",
+      "releaseDate": "2026-12-21",
+      "changelog": "[YENİ] Uygulamanın görünümü tamamen yenilendi: kurumsal renkler, yeni logo ve uygulama simgesi, daha sade bir ekran. \n[YENİ] VIDCO'ya giriş artık 'VIDCO'ya Bağlan' düğmesiyle, tarayıcıda kurumunuzun VIDCO sayfasında yapılıyor. Şifreniz bu uygulamaya gelmez; bağlantınız bir sonraki açılışta da hatırlanır. \n[YENİ] Sözleşmeler sisteme artık VIDCO entegrasyon servisi üzerinden doğrudan yükleniyor. Yükleme sırasında tarayıcı açılmıyor; işlem daha hızlı ve kararlı. \n[YENİ] Log ekranı yerine anlaşılır bildirimler: her uyarıda ne olduğu, nedeni ve ne yapmanız gerektiği yazıyor. Yüklenemeyen sözleşmelerin sebebi tek tek gösteriliyor. \n[İYİLEŞTİRME] 'Başlat' düğmesi kaldırıldı; yerine 'Seçilen Sözleşmeleri Yükle' ve 'E-Devletten Raporları Çek' düğmeleri geldi. 'Bağlantı Testi' ve 'Log Klasörünü Aç' ekranın altında. \n[İYİLEŞTİRME] e-Devlet ekranında oluşan beklenmedik hatalarda teknik mesaj yerine anlaşılır bir açıklama gösteriliyor."
     }
   ]
 }
